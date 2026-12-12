@@ -1,0 +1,58 @@
+from models import SKUState
+
+
+def get_sample_skus() -> list[SKUState]:
+    return [
+        SKUState(
+            sku="FRZ-TRKY-16",
+            name="Frozen Whole Turkey (16 lb)",
+            sales_floor_qty=0,
+            backroom_qty=38,
+            backroom_max_capacity=40,
+            in_transit_qty=0,
+            avg_daily_sales=20.0,
+            lead_time_days=2,
+            unit_cost=18.50,
+            safety_stock=8,
+            case_pack_size=4,
+        ),
+        SKUState(
+            sku="DRY-STUF-06",
+            name="Herb Stuffing Mix (6 oz)",
+            sales_floor_qty=12,
+            backroom_qty=24,
+            backroom_max_capacity=96,
+            in_transit_qty=12,
+            avg_daily_sales=15.0,
+            lead_time_days=2,
+            unit_cost=1.98,
+            safety_stock=12,
+            case_pack_size=12,
+        ),
+        SKUState(
+            sku="CAN-YAMS-29",
+            name="Canned Candied Yams (29 oz)",
+            sales_floor_qty=0,
+            backroom_qty=60,
+            backroom_max_capacity=72,
+            in_transit_qty=0,
+            avg_daily_sales=22.0,
+            lead_time_days=3,
+            unit_cost=2.45,
+            safety_stock=12,
+            case_pack_size=12,
+        ),
+        SKUState(
+            sku="CAN-CORN-15",
+            name="Canned Whole Kernel Corn (15 oz)",
+            sales_floor_qty=40,
+            backroom_qty=24,
+            backroom_max_capacity=120,
+            in_transit_qty=24,
+            avg_daily_sales=10.0,
+            lead_time_days=2,
+            unit_cost=0.88,
+            safety_stock=12,
+            case_pack_size=12,
+        ),
+    ]
